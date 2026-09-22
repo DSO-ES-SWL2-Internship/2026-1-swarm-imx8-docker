@@ -1,0 +1,583 @@
+=== Appended recipes ===
+alsa-lib_1.2.15.3.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-multimedia/alsa/alsa-lib_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/alsa/alsa-lib_%.bbappend
+alsa-state.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/alsa-state/alsa-state.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-bsp/alsa-state/alsa-state.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/alsa-state/alsa-state.bbappend
+alsa-ucm-conf_1.2.15.3.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/alsa/alsa-ucm-conf_%.bbappend
+alsa-utils_1.2.15.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/alsa/alsa-utils_%.bbappend
+avahi_0.8.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-connectivity/avahi/avahi_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-connectivity/avahi/avahi_%.bbappend
+base-files_3.0.14.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-yocto/meta-poky/recipes-core/base-files/base-files_%.bbappend
+bind_9.20.22.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/bind/bind_%.bbappend
+bluealsa_4.3.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/multimedia-layer/recipes-multimedia/bluealsa/bluealsa_%.bbappend
+bluez5_5.86.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-connectivity/bluez5/bluez5_5.%.bbappend
+bpftool.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/dynamic-layers/openembedded-layer/recipes-devtools/bpftool/bpftool.bbappend
+build-sysroots.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-qt6/recipes-core/meta/build-sysroots.bbappend
+busybox_1.37.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-yocto/meta-poky/recipes-core/busybox/busybox_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/busybox/busybox_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/busybox/busybox_%.bbappend
+ca-certificates_20260223.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-support/ca-certificates/ca-certificates_%.bbappend
+cairo_1.18.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/cairo/cairo_%.bbappend
+clang_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/clang-layer/recipes-devtools/clang/clang_git.bbappend
+clutter-1.0_1.26.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/gnome-layer/recipes-graphics/clutter/clutter-1.0_%.bbappend
+cmake_4.3.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-devtools/cmake/cmake_%.bbappend
+cmake-native_4.3.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-devtools/cmake/cmake-native_%.bbappend
+cogl-1.0_1.22.8.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/gnome-layer/recipes-graphics/cogl/cogl-1.0_%.bbappend
+connman-conf.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-connectivity/connman/connman-conf.bbappend
+core-image-weston.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/images/core-image-weston.bbappend
+cronie_1.7.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-extended/cronie/cronie_%.bbappend
+crypto-af-alg_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/smw/crypto-af-alg_%.bbappend
+cryptodev-linux_1.14.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-kernel/cryptodev/cryptodev-linux_1.14.bbappend
+devil_1.8.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-graphics/devil/devil_%.bbappend
+docker-moby_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/virtualization-layer/recipes-containers/docker/docker-moby_%.bbappend
+dvb-apps_1.1.1.20140321.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-multimedia/dvb-apps/dvb-apps_%.bbappend
+firmware-nxp-wifi_1.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-dso/recipes-bsp/firmware-imx/firmware-nxp-wifi_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/firmware-imx/firmware-nxp-wifi_%.bbappend
+flac_1.5.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/flac/flac_%.bbappend
+flatbuffers_24.3.25.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-ml/recipes-devtools/flatbuffers/flatbuffers_24.%.bbappend
+formfactor_0.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/formfactor/formfactor_0.0.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-bsp/formfactor/formfactor_%.bbappend
+fsl-image-mfgtool-initramfs.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/images/fsl-image-mfgtool-initramfs.bbappend
+fsl-image-multimedia.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/images/fsl-image-multimedia.bbappend
+fsl-rc-local.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/fsl-rc-local/fsl-rc-local.bbappend
+gdb_17.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-devtools/gdb/gdb_%.bbappend
+ghostscript_10.06.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-extended/ghostscript/ghostscript_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-extended/ghostscript/ghostscript_%.bbappend
+glew_2.3.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/glew/glew_%.bbappend
+glib-2.0_2.88.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/glib-2.0/glib-2.0_%.bbappend
+glm_0.9.9.8.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-distro/recipes-graphics/glm/glm_%.bbappend
+glmark2_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/openembedded-layer/recipes-benchmark/glmark2/glmark2_%.bbappend
+gnu-efi_4.0.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/gnu-efi/gnu-efi_%.bbappend
+gnutls_3.8.12.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-support/gnutls/gnutls_%.bbappend
+gstreamer1.0_1.28.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-ml/recipes-multimedia/gstreamer/gstreamer1.0_%.imx.bbappend
+gstreamer1.0_1.26.6.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-ml/recipes-multimedia/gstreamer/gstreamer1.0_%.imx.bbappend
+gstreamer1.0_1.28.1.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-ml/recipes-multimedia/gstreamer/gstreamer1.0_%.imx.bbappend
+gstreamer1.0-plugins-base_1.26.6.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-multimedia/gstreamer/gstreamer1.0-plugins-base_1.26.6.imx.bbappend
+gstreamer1.0-plugins-base_1.28.1.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/gstreamer/gstreamer1.0-plugins-base_1.28.1.imx.bbappend
+gtk+3_3.24.51.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/gtk+/gtk+3_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-gnome/gtk+3/gtk+3_%.bbappend
+harfbuzz_12.3.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/harfbuzz/harfbuzz_%.bbappend
+hostapd_2.11.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-connectivity/hostapd/hostapd_2.11.bbappend
+hwdata_0.405.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-support/hwdata/hwdata_%.bbappend
+imx-alsa-plugins_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/alsa/imx-alsa-plugins_git.bbappend
+imx-atf_2.12.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-bsp/imx-atf/imx-atf_%.bbappend
+imx-atf_2.14.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-bsp/imx-atf/imx-atf_%.bbappend
+imx-boot_1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-mkimage/imx-boot_1.0.bbappend
+imx-boot_1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-mkimage/imx-boot_1.0.bbappend
+imx-image-full.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-nxp-demo-experience/recipes-gopoint/imx-image-full/imx-image-full.bbappend
+imx-test_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-test/imx-test_git.bbappend
+imx-vpuwrap_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/imx-vpuwrap/imx-vpuwrap_git.bbappend
+init-ifupdown_1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-core/init-ifupdown/init-ifupdown_1.0.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-core/init-ifupdown/init-ifupdown_%.bbappend
+initscripts_1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/initscripts/initscripts_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/initscripts/initscripts_1.%.bbappend
+intel-gpu-tools_1.22.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-graphics/intel-gpu-tools/intel-gpu-tools_1.22.bbappend
+iproute2_6.19.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-connectivity/iproute2/iproute2_%.bbappend
+iptables_1.8.13.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-extended/iptables/iptables_1.%.bbappend
+jailhouse-imx_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-extended/jailhouse/jailhouse-imx_git.bbappend
+kernel-module-nxp-wlan_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-kernel/kernel-modules/kernel-module-nxp-wlan_git.bbappend
+kernel-selftest.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/dynamic-layers/openembedded-layer/recipes-kernel/kernel-selftest/kernel-selftest.bbappend
+keyctl-caam_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/smw/keyctl-caam_%.bbappend
+libcamera_0.6.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/multimedia-layer/recipes-multimedia/libcamera/libcamera_%.bbappend
+libcamera_0.6.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/multimedia-layer/recipes-multimedia/libcamera/libcamera_%.bbappend
+libepoxy_1.5.10.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/libepoxy/libepoxy_1.5.%.bbappend
+libglu_9.0.3.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/mesa/libglu_%.bbappend
+liblc3_1.0.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/multimedia-layer/recipes-multimedia/liblc3/liblc3_%.bbappend
+libmnl_1.0.5.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-extended/libmnl/libmnl_%.bbappend
+libnetfilter-conntrack_1.1.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/networking-layer/recipes-filter/libnetfilter/libnetfilter-conntrack_%.bbappend
+libnfnetlink_1.0.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/networking-layer/recipes-filter/libnfnetlink/libnfnetlink_%.bbappend
+libsdl2_2.32.10.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/libsdl2/libsdl2_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/libsdl2/libsdl2_%.bbappend
+libstd-rs_1.94.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-devtools/rust/libstd-rs_%.bbappend
+libubootenv_0.3.7.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-bsp/u-boot/libubootenv_%.bbappend
+libva_2.23.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/libva/libva_%.bbappend
+libvirt_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/virtualization-layer/recipes-extended/libvirt/libvirt_%.bbappend
+libvorbis_1.3.7.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-multimedia/libvorbis/libvorbis_%.bbappend
+libxcrypt_4.5.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/libxcrypt/libxcrypt_%.bbappend
+linux-atm_2.5.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-firmware_20260410.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-kernel/linux-firmware/linux-firmware_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-kernel/linux-firmware/linux-firmware_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-imx_6.18.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-imx_6.18.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-imx-headers_6.18.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-imx-headers_6.18.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-libc-headers_6.18.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-serial-test_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-yocto-fitimage.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+lttng-modules_2.14.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-kernel/lttng/lttng-modules_%.bbappend
+matchbox-session-sato_0.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-sato/matchbox-sato/matchbox-session-sato_%.bbappend
+matter.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/nxp-matter-baseline/recipes-matter/matter/matter.bbappend
+mdadm_4.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-extended/mdadm/mdadm_%.bbappend
+mesa-demos_9.0.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/mesa/mesa-demos_%.bbappend
+mesa-gl.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/mesa/mesa-gl.bbappend
+meta-environment-extsdk.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/meta/meta-environment-extsdk.bbappend
+meta-environment.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/meta/meta-environment.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-core/meta/meta-environment.bbappend
+mpv_0.41.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/openembedded-layer/recipes-multimedia/mpv/mpv_%.bbappend
+nativesdk-packagegroup-sdk-host.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-core/packagegroup/nativesdk-packagegroup-sdk-host.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/packagegroups/nativesdk-packagegroup-sdk-host.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-core/packagegroup/nativesdk-packagegroup-sdk-host.bbappend
+nativesdk-sdk-provides-dummy.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-core/packagegroup/nativesdk-sdk-provides-dummy.bbappend
+ncurses_6.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/ncurses/ncurses_%.bbappend
+nfs-utils_2.8.7.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-connectivity/nfs-utils/nfs-utils_%.bbappend
+nnshark_2023.11.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-nnstreamer/nnshark/nnshark_2023.11.imx.bbappend
+nnstreamer_2.4.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-nnstreamer/nnstreamer/nnstreamer_2.4.2.bbappend
+nnstreamer-edge_0.2.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-nnstreamer/nnstreamer-edge/nnstreamer-edge_0.2.6.bbappend
+nxp-afe_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/nxp-afe/nxp-afe_git.bbappend
+opengl-es-cts_3.2.14.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/vk-gl-cts/opengl-es-cts_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/vk-gl-cts/opengl-es-cts_3.2.14.0.bbappend
+opengl-es-cts_3.2.9.3.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/vk-gl-cts/opengl-es-cts_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/vk-gl-cts/opengl-es-cts_3.2.9.3.bbappend
+openssl_3.5.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-connectivity/openssl/openssl_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-connectivity/openssl/openssl_3.5.%.bbappend
+optee-os_4.8.0.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee-ftpm/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/stmm-imx/optee-os_%.imx.bbappend
+optee-os_4.10.0.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee-ftpm/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/stmm-imx/optee-os_%.imx.bbappend
+packagegroup-core-buildessential.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/packagegroups/packagegroup-core-buildessential.bbappend
+packagegroup-core-full-cmdline.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-core-full-cmdline.bbappend
+packagegroup-core-standalone-sdk-target.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/packagegroups/packagegroup-core-standalone-sdk-target.bbappend
+packagegroup-core-tools-profile.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-core-tools-profile.bbappend
+packagegroup-core-tools-testapps.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-core-tools-testapps.bbappend
+packagegroup-core-x11-sato.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-core-x11-sato.bbappend
+packagegroup-cross-canadian.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/packagegroups/packagegroup-cross-canadian.bbappend
+packagegroup-fsl-gstreamer1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-fsl-gstreamer1.0.bbappend
+packagegroup-fsl-mfgtool.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-fsl-mfgtool.bbappend
+packagegroup-fsl-tools-benchmark.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-fsl-tools-benchmark.bbappend
+packagegroup-fsl-tools-gpu-external.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-fsl/packagegroups/packagegroup-fsl-tools-gpu-external.bbappend
+packagegroup-fsl-tools-testapps.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/packagegroup/packagegroup-fsl-tools-testapps.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/clang-layer/recipes-fsl/packagegroup/packagegroup-fsl-tools-testapps.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/nxp-matter-baseline/recipes-fsl/packagegroup/packagegroup-fsl-tools-testapps.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/nxp-openthread/recipes-fsl/packagegroup/packagegroup-fsl-tools-testapps.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/virtualization-layer/recipes-fsl/packagegroup/packagegroup-fsl-tools-testapps.bbappend
+packagegroup-meta-oe.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-openembedded/meta-oe/dynamic-layers/meta-python/recipes-core/packagegroups/packagegroup-meta-oe.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-openembedded/meta-oe/dynamic-layers/multimedia-layer/recipes-core/packagegroups/packagegroup-meta-oe.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-openembedded/meta-oe/dynamic-layers/networking-layer/recipes-core/packagegroups/packagegroup-meta-oe.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-openembedded/meta-oe/dynamic-layers/gnome-layer/recipes-core/packagegroups/packagegroup-meta-oe.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-openembedded/meta-oe/dynamic-layers/perl-layer/recipes-core/packagegroups/packagegroup-meta-oe.bbappend
+pango_1.57.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/pango/pango_%.bbappend
+parsec-service_1.4.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/parsec-layer/recipes-parsec/parsec-service/parsec-service_%.bbappend
+piglit_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/piglit/piglit_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/piglit/piglit_%.bbappend
+pipewire_1.6.3.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/multimedia-layer/recipes-multimedia/pipewire/pipewire_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/multimedia-layer/recipes-multimedia/pipewire/pipewire_%.bbappend
+pointercal-xinput_0.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/xinput-calibrator/pointercal-xinput_%.bbappend
+procps_4.0.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-extended/procps/procps_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-extended/procps/procps_%.bbappend
+psplash_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-yocto/meta-poky/recipes-core/psplash/psplash_git.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/psplash/psplash_git.bbappend
+pulseaudio_17.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-multimedia/pulseaudio/pulseaudio_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/pulseaudio/pulseaudio_%.bbappend
+python3_3.14.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-devtools/python/python3_%.bbappend
+python3-appdirs_1.4.4.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-python/recipes-devtools/python/python3-appdirs_%.bbappend
+python3-cffi_2.0.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-devtools/python/python3-cffi_%.bbappend
+python3-matplotlib_3.10.8.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-python/recipes-devtools/python/python3-matplotlib_%.bbappend
+python3-pyelftools_0.32.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-devtools/python/python3-pyelftools_%.bbappend
+pytorch_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/pytorch/pytorch_git.bbappend
+qemu_10.2.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-devtools/qemu/qemu_%.bbappend
+qemu_10.2.5.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-devtools/qemu/qemu_%.bbappend
+qemu-system-native_10.2.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-devtools/qemu/qemu-system-native_%.bbappend
+qemu-system-native_10.2.5.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-devtools/qemu/qemu-system-native_%.bbappend
+qhull_2020.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-nxp-demo-experience/recipes-extended/qhull/qhull_%.bbappend
+qtbase_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/qt6-layer/recipes-qt/qt6/qtbase_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/dynamic-layers/qt6-layer/recipes-qt/qt6/qtbase_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/qt6-layer/recipes-qt/qt6/qtbase_%.bbappend
+qtmultimedia_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/qt6-layer/recipes-qt/qt6/qtmultimedia_%.bbappend
+qtquick3d_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/qt6-layer/recipes-qt/qt6/qtquick3d_git.bbappend
+qtwayland_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/qt6-layer/recipes-qt/qt6/qtwayland_%.bbappend
+qtwebengine_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/qt6-layer/recipes-qt/qt6/qtwebengine_%.bbappend
+rapidjson_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-devtools/rapidjson/rapidjson_git.bbappend
+renderdoc_1.38.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/renderdoc/renderdoc_%.bbappend
+renderdoc_1.37.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-graphics/renderdoc/renderdoc_%.bbappend
+rpm_4.20.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-devtools/rpm/rpm_%.bbappend
+sg3-utils_1.48.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/openembedded-layer/recipes-support/sg3-utils/sg3-utils_%.bbappend
+systemd_259.5.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-core/systemd/systemd_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-core/systemd/systemd_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/systemd/systemd_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/systemd/systemd_%.bbappend
+systemd-boot_259.5.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-core/systemd/systemd-boot_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-core/systemd/systemd-boot_%.bbappend
+systemd-conf_1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-core/systemd/systemd-conf_%.bbappend
+sysvinit-inittab_2.88dsf.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/sysvinit/sysvinit-inittab_2.88dsf.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-core/sysvinit/sysvinit-inittab_2.%.bbappend
+tensorflow-lite_2.19.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-ml/recipes-libraries/tensorflow-lite/tensorflow-lite_2.%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tensorflow-lite/tensorflow-lite_2.19.0.bbappend
+tensorflow-lite-vx-delegate_2.19.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tensorflow-lite/tensorflow-lite-vx-delegate_2.19.0.bbappend
+tim-vx_1.2.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tim-vx/tim-vx_1.2.2.bbappend
+trusted-firmware-a_2.14.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+trusted-firmware-a_2.10.30.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+trusted-firmware-a_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+trusted-firmware-a_2.12.10.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/meta-arm/recipes-bsp/trusted-firmware-a/trusted-firmware-a_%.bbappend
+ttf-dejavu_2.37.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-graphics/ttf-fonts/ttf-dejavu_2.%.bbappend
+tvm_0.7.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tvm/tvm_0.7.0.bbappend
+u-boot-imx_2025.04.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-bsp/u-boot/u-boot-imx_%.bbappend
+u-boot-imx_2026.04.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-bsp/u-boot/u-boot-imx_%.bbappend
+udev-extraconf_1.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/udev/udev-extraconf_%.bbappend
+udev-rules-imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-core/udev/udev-rules-imx.bbappend
+v4l-utils_1.32.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/multimedia-layer/recipes-multimedia/v4l2apps/v4l-utils_%.bbappend
+valgrind_3.26.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-devtools/valgrind/valgrind_%.bbappend
+vhost-device-gpio_0.1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/virtualization-layer/recipes-extended/vhost-device/vhost-device-gpio_%.bbappend
+vhost-device-i2c_0.1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/virtualization-layer/recipes-extended/vhost-device/vhost-device-i2c_%.bbappend
+vhost-device-rng_0.1.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/virtualization-layer/recipes-extended/vhost-device/vhost-device-rng_%.bbappend
+vim_9.2.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-support/vim/vim_%.bbappend
+vlc_3.0.23.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/multimedia-layer/recipes-multimedia/vlc/vlc_%.bbappend
+vulkan-loader_1.4.341.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/vulkan/vulkan-loader_%.bbappend
+vulkan-loader_1.3.275.0.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/vulkan/vulkan-loader_%.bbappend
+vulkan-samples_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/vulkan/vulkan-samples_%.bbappend
+vulkan-validation-layers_1.3.275.0.imx.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/vulkan/vulkan-validation-layers_1.3.275.0.imx.bbappend
+vulkan-wsi-layer_git.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/vulkan/vulkan-wsi-layer_%.bbappend
+waffle_1.8.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/waffle/waffle_%.bbappend
+wayland_1.24.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/wayland/wayland_%.bbappend
+wayland-protocols_1.47.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/wayland/wayland-protocols_%.bbappend
+webkitgtk_2.50.6.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-sato/webkit/webkitgtk_%.bbappend
+weston-init.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/wayland/weston-init.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/wayland/weston-init.bbappend
+wireplumber_0.5.14.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/dynamic-layers/multimedia-layer/recipes-multimedia/wireplumber/wireplumber_%.bbappend
+wpa-supplicant_2.11.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-connectivity/wpa-supplicant/wpa-supplicant_2.11.bbappend
+WARNING: preferred version 4.21.imx+stable of xen not available (for item xen)
+WARNING: versions of xen available: 4.19.0+stable 4.20.0+stable 4.21-dev+git 4.21.0+stable
+xinput-calibrator_0.8.0.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/xinput-calibrator/xinput-calibrator_%.bbappend
+xserver-xf86-config_0.1.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/xorg-xserver/xserver-xf86-config_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/xorg-xserver/xserver-xf86-config_%.bbappend
+xserver-xorg_21.1.21.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/xorg-xserver/xserver-xorg_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/xorg-xserver/xserver-xorg_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-graphics/xorg-xserver/xserver-xorg_%.bbappend
+xwayland_24.1.9.bb:
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/xwayland/xwayland_%.bbappend
+eiq-examples_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/eiq-examples/eiq-examples_git.bbappend
+ethos-u-driver-stack_24.05.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/ethos-u-driver-stack/ethos-u-driver-stack_24.05.bbappend
+ethos-u-firmware_24.05.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/ethos-u-driver-stack/ethos-u-firmware_24.05.bbappend
+tensorflow-lite-ethosu-delegate_2.19.0.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tensorflow-lite/tensorflow-lite-ethosu-delegate_2.19.0.bbappend
+tensorflow-lite-neutron-delegate_2.19.0.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/tensorflow-lite/tensorflow-lite-neutron-delegate_2.19.0.bbappend
+gstreamer1.0-libav_1.28.1.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-multimedia/gstreamer/gstreamer1.0-libav_%.bbappend
+gstreamer1.0-plugins-ugly_1.28.1.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/gstreamer/gstreamer1.0-plugins-ugly_1.28.1.bbappend
+libcamera_0.7.1.imx.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/multimedia-layer/recipes-multimedia/libcamera/libcamera_%.bbappend
+opencl-icd-loader_2024.10.24.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-core/opencl/opencl-icd-loader_%.bbappend
+edk2-firmware_202602.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/uefi/edk2-firmware_%.bbappend
+optee-os_4.9.0.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee-ftpm/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/stmm-imx/optee-os_%.imx.bbappend
+optee-os_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee-ftpm/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/optee/optee-os_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/stmm-imx/optee-os_%.imx.bbappend
+libts_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/trusted-services/libts_%.bbappend
+ts-sp-smm-gateway_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-security/trusted-services/ts-sp-smm-gateway_%.bbappend
+imx-lib_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-lib/imx-lib_git.bbappend
+imx-secure-enclave-prime_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-secure-enclave/imx-secure-enclave%.bbappend
+imx-secure-enclave-seco_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-secure-enclave/imx-secure-enclave%.bbappend
+imx-secure-enclave_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-bsp/imx-secure-enclave/imx-secure-enclave%.bbappend
+mc-utils_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/mc-utils/mc-utils_git.bbappend
+rcw_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/rcw/rcw_git.bbappend
+u-boot-fslc_2025.01.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/u-boot/u-boot-fslc_%.bbappend
+linux-fslc-imx_6.18.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-fslc-lts_6.1.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-fslc-lts_6.6.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-fslc-qoriq_5.4.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-kernel/linux/linux-fslc-qoriq_5.4.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-fslc_6.12.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-kernel/linux/linux-fslc_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-qoriq_6.12.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+ethos-u-driver-stack_24.05.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/ethos-u-driver-stack/ethos-u-driver-stack_24.05.bbappend
+ethos-u-firmware_24.05.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-ml/recipes-libraries/ethos-u-driver-stack/ethos-u-firmware_24.05.bbappend
+gstreamer1.0-libav_1.26.6.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-multimedia/gstreamer/gstreamer1.0-libav_%.bbappend
+gstreamer1.0-plugins-ugly_1.26.6.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-multimedia/gstreamer/gstreamer1.0-plugins-ugly_1.26.6.bbappend
+libcamera_0.6.0.imx.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/multimedia-layer/recipes-multimedia/libcamera/libcamera_%.bbappend
+itest_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/dynamic-layers/meta-arm/recipes-security/smw/itest_git.bbappend
+opencl-icd-loader_2025.07.22.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/openembedded-layer/recipes-core/opencl/opencl-icd-loader_%.bbappend
+u-boot_2026.01.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/u-boot/u-boot_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-bsp/u-boot/u-boot_%.bbappend
+musl_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-core/musl/musl_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-core/musl/musl_%.bbappend
+mesa.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale/recipes-graphics/mesa/mesa.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-graphics/mesa/mesa.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/dynamic-layers/qt6-layer/recipes-graphics/mesa/mesa.bbappend
+linux-dummy.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-yocto-dev.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-yocto-rt_6.18.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-kernel/linux/linux-yocto-rt_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-yocto-tiny_6.18.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-yocto_6.18.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-kernel/linux/linux-yocto_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+ffmpeg_8.0.1.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-multimedia/ffmpeg/ffmpeg_%.bbappend
+gstreamer1.0-libav_1.28.2.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-clang/recipes-multimedia/gstreamer/gstreamer1.0-libav_%.bbappend
+x264_git.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-bsp/recipes-multimedia/x264/x264_%.bbappend
+u-boot_2026.01.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-bsp/u-boot/u-boot_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-bsp/u-boot/u-boot_%.bbappend
+linux-yocto_6.18.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-arm/meta-arm/recipes-kernel/linux/linux-yocto%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-security/meta-tpm/recipes-kernel/linux/linux-yocto_%.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+qoriq-atf_1.5.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/atf/qoriq-atf_1.5.bbappend
+u-boot-qoriq_2019.10.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/u-boot/u-boot-qoriq_2019.10.bbappend
+linux-boundary_6.1.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-kontron_5.10.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-qoriq_5.4.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-kernel/linux/linux-qoriq_5.4.bbappend
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+linux-variscite_4.14.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-virtualization/recipes-kernel/linux/linux-%.bbappend
+fsl-image-machine-test.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-imx/meta-imx-sdk/recipes-fsl/images/fsl-image-machine-test.bbappend
+qoriq-atf_1.5.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/atf/qoriq-atf_1.5.bbappend
+qoriq-atf_1.5.bb (skipped):
+  /home/dsointern/projects/intern1-swarm/imx8/imx-docker/yocto-builds/sources/meta-freescale-3rdparty/recipes-bsp/atf/qoriq-atf_1.5.bbappend
+

@@ -1,0 +1,28 @@
+# Only read by interactive non-login shells by default (e.g. opening a new terminal tab in
+# an existing session) -- NOT by a fresh serial/SSH login, which is why files/profile
+# alongside this explicitly sources it.
+eval "$(dircolors)"
+export LS_COLORS
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+alias egrep='egrep --color=auto'
+alias fgrep='fgrep --color=auto'
+export PS1='\[\e[32m\]\u@\h\[\e[0m\]:\[\e[34m\]\w\[\e[0m\]\$ '
+
+# --- carried over from the dev VM's .bashrc ---
+alias ll='ls -alF --color=auto'
+alias la='ls -A --color=auto'
+alias l='ls -CF --color=auto'
+alias lr='ls -la --color=auto'
+alias b='cd ..'
+alias bb='cd ../..'
+alias bbb='cd ../../..'
+alias nv='vim'   # nvim isn't installed on this image; vim is (see local.conf IMAGE_INSTALL)
+
+h() {
+	# last 50 history lines, deduped by command text (ignoring the line
+	# number) -- tac+awk keeps each command's MOST RECENT occurrence, so a
+	# command run again recently shows up once, at its latest position,
+	# instead of once per occurrence or stuck at its first occurrence
+	history | tail -n 50 | tac | awk '{cmd=$0; sub(/^[ \t]*[0-9]+[ \t]+/, "", cmd); if (!seen[cmd]++) print $0}' | tac
+}

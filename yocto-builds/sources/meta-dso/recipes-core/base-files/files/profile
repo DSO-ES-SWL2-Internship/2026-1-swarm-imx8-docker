@@ -1,0 +1,5 @@
+# A fresh serial console or SSH login is a login shell -- bash reads this file on login but
+# does NOT automatically read .bashrc unless told to here.
+if [ -f ~/.bashrc ]; then
+    . ~/.bashrc
+fi

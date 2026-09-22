@@ -3,7 +3,7 @@
 # pinned in versions.txt — never hand-edited, and not worth duplicating
 # upstream layer history into this repo.
 yocto-builds/.repo/
-yocto-builds/sources/
+yocto-builds/sources/*
 yocto-builds/downloads/
 
 # Add custom meta-dso Bitbake layer (contains various utility config recipes)
