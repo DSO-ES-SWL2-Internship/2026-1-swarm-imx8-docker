@@ -43,8 +43,21 @@ if [ -d "${HOME}/.ssh" ]; then
     VOLUME_MOUNTS="${VOLUME_MOUNTS} --volume ${HOME}/.ssh:${HOME}/.ssh:ro"
 fi
 
+# Mounted to a *different* path, read-only, then copied onto the real ${HOME}/.gitconfig path
+# inside the container at startup (see GITCONFIG_SETUP, used in the docker run command below)
+# -- NOT mounted directly at
+# ${HOME}/.gitconfig itself. Docker single-file bind mounts make that destination path an
+# actual VFS mount point, and git's config writer does an atomic write (new temp file, then
+# rename() over the target) -- renaming over an active mount point fails with "Device or
+# resource busy" regardless of the mount's read/write flag, which is what onnxruntime's
+# do_compile kept hitting (it needs a real `git config --global --add safe.directory ...` write
+# to work around git's "dubious ownership" check for building pybind11). Copying the content
+# onto a path that was never itself a mount point sidesteps this entirely -- from that point on
+# it's a completely ordinary, freely-rewritable file for the life of the container.
+GITCONFIG_SETUP=""
 if [ -f "${HOME}/.gitconfig" ]; then
-    VOLUME_MOUNTS="${VOLUME_MOUNTS} --volume ${HOME}/.gitconfig:${HOME}/.gitconfig:ro"
+    VOLUME_MOUNTS="${VOLUME_MOUNTS} --volume ${HOME}/.gitconfig:${HOME}/.gitconfig.host-ro:ro"
+    GITCONFIG_SETUP="cp ${HOME}/.gitconfig.host-ro ${HOME}/.gitconfig 2>/dev/null; "
 fi
 
 # Pass configuration as environment variables to container
@@ -61,4 +74,4 @@ docker run -it --rm \
     --env REMOTE=${REMOTE} \
     --env DOCKER_WORKDIR=${DOCKER_WORKDIR} \
     ${TAG} \
-    ${COMMAND}
+    bash -c "${GITCONFIG_SETUP}exec ${COMMAND}"
