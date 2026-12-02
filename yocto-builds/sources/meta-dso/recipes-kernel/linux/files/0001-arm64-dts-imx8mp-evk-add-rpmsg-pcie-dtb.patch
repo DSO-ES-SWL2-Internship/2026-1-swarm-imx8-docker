@@ -1,0 +1,21 @@
+arm64: dts: imx8mp-evk: add rpmsg + pcie composite dtb
+
+The M7 (RPMsg) tree and the PCIe overlay exclude each other as shipped. Build
+imx8mp-evk-rpmsg.dtb with imx8mp-evk-pcie.dtbo applied, so the Cortex-M7 and the
+Wi-Fi card (PCIe) work in one boot. Same pattern as imx8dxl-evk-pcie-ep-rpmsg.
+
+Upstream-Status: Inappropriate [board-specific configuration for this project]
+---
+--- a/arch/arm64/boot/dts/freescale/Makefile	2026-12-01 15:53:10.028176062 +0800
++++ b/arch/arm64/boot/dts/freescale/Makefile	2026-12-01 15:53:10.057176063 +0800
+@@ -357,6 +357,10 @@
+ imx8mp-evk-pcie-ep-dtbs += imx8mp-evk-pcie.dtb imx-pcie0-ep.dtbo
+ dtb-$(CONFIG_ARCH_MXC) += imx8mp-evk-pcie-ep.dtb
+ 
++# RPMsg (Cortex-M7) tree plus the PCIe overlay: M7 and the Wi-Fi card in one boot
++imx8mp-evk-rpmsg-pcie-dtbs := imx8mp-evk-rpmsg.dtb imx8mp-evk-pcie.dtbo
++dtb-$(CONFIG_ARCH_MXC) += imx8mp-evk-rpmsg-pcie.dtb
++
+ imx8mp-tqma8mpql-mba8mpxl-lvds-tm070jvhg33-dtbs += imx8mp-tqma8mpql-mba8mpxl.dtb imx8mp-tqma8mpql-mba8mpxl-lvds-tm070jvhg33.dtbo
+ imx8mp-tqma8mpql-mba8mpxl-lvds-g133han01-dtbs += imx8mp-tqma8mpql-mba8mpxl.dtb imx8mp-tqma8mpql-mba8mpxl-lvds-g133han01.dtbo
+ imx8mp-tqma8mpql-mba8mp-ras314-imx219-dtbs += imx8mp-tqma8mpql-mba8mp-ras314.dtb imx8mp-tqma8mpql-mba8mp-ras314-imx219.dtbo
